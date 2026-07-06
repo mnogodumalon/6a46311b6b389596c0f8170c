@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "patienten",
+      "app_id": "6a46310362b919fe1447589f",
+      "path": "/rest/apps/6a46310362b919fe1447589f/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "geburtsdatum",
+        "telefon",
+        "email",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Patienten — Formular"
+    },
+    {
+      "entity": "termine",
+      "app_id": "6a463107fd199de6fb6258a6",
+      "path": "/rest/apps/6a463107fd199de6fb6258a6/records",
+      "allowed_fields": [
+        "behandlungsart",
+        "datum_uhrzeit",
+        "status",
+        "therapeut",
+        "terminnotizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Termine — Formular"
+    }
+  ]
+}

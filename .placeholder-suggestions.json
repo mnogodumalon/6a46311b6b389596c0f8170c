@@ -1,0 +1,18 @@
+{
+  "PatientenDialog.tsx": {
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "geburtsdatum": "Geburtsdatum eingeben",
+    "telefon": "z. B. +49 30 123456789",
+    "email": "z. B. anna@example.com",
+    "notizen": "Allergien, Besonderheiten, Anamnese..."
+  },
+  "TermineDialog.tsx": {
+    "patient": "Welcher Patient?",
+    "behandlungsart": "Welche Behandlung?",
+    "datum_uhrzeit": "Wann findet der Termin statt?",
+    "status": "z. B. Angefragt, Bestätigt",
+    "therapeut": "Name des Therapeuten/der Therapeutin",
+    "terminnotizen": "Behandlung, Fortschritt, Besonderheiten..."
+  }
+}

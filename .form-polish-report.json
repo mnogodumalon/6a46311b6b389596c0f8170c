@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Patienten": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten-Entity ohne Number-Felder, Lookup-Abhängigkeiten oder berechenbare Größen — Vorname, Nachname, Geburtsdatum, Kontakt-Infos und Notizen. Keine computed-Formeln sinnvoll."
+    },
+    "Termine": {
+      "placeholders_set": 6,
+      "defaults_keys": ["datum_uhrzeit", "behandlungsart", "status"],
+      "computed_keys": [],
+      "reason": "Appointment-Entity mit applookup auf Patienten, Lookup-Felder für Behandlungsart und Status, Datum-Uhrzeit und Notizen. Keine Number-Felder vorhanden — daher keine computed-Formeln. Defaults: Termin-Datum=heute mit Uhrzeit, Behandlung=erste Option (Manuelle Therapie), Status=Angefragt."
+    }
+  }
+}
